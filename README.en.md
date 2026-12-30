@@ -1,6 +1,6 @@
 ![Kauê Almeida e Silva — Full Stack Developer · Campo Grande, Brazil](https://raw.githubusercontent.com/kaueasilva/kaueasilva/main/header.png)
 
-[LinkedIn](https://www.linkedin.com/in/devkaueasilva/) · [Email](mailto:kaueasilva.dev@gmail.com) · [Résumé (PDF)](https://github.com/kaueasilva/kaueasilva.github.io/blob/main/resume.pdf) · [Português](https://github.com/kaueasilva)
+[Portfolio](https://kaueasilva.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/devkaueasilva/) · [Email](mailto:kaueasilva.dev@gmail.com) · [Résumé (PDF)](https://github.com/kaueasilva/kaueasilva.github.io/blob/main/resume.pdf) · [Português](https://github.com/kaueasilva)
 
 I’m a **junior full stack developer** based in Campo Grande, Brazil. I completed my degree in Systems Analysis and Development at Universidade Católica Dom Bosco (UCDB) in 2026. I’m looking for my first professional software development role.
 
